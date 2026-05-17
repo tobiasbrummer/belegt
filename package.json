@@ -1,0 +1,36 @@
+{
+  "name": "belegt",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prebuild:themes": "cpy \"node_modules/@public-ui/themes/assets/**/*\" public/assets --dot",
+    "prebuild:components": "cpy \"node_modules/@public-ui/components/assets/**/*\" public/assets --dot",
+    "prebuild:kolicons-root": "cpy \"node_modules/@public-ui/components/assets/kolicons/kolicons.*\" public",
+    "prebuild:webfonts-root": "cpy \"node_modules/@public-ui/themes/assets/fontawesome-free/webfonts/**/*\" public/webfonts",
+    "prebuild:material-fonts-root": "cpy \"node_modules/@public-ui/themes/assets/material-symbols-subset/fonts/**/*\" public/fonts",
+    "prebuild": "npm-run-all2 prebuild:*",
+    "dev": "npm-run-all2 prebuild && vite",
+    "build": "npm-run-all2 prebuild && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@public-ui/components": "4.1.2",
+    "@public-ui/react-v19": "4.1.2",
+    "@public-ui/themes": "4.1.2",
+    "adopted-style-sheets": "1.1.9-rc.21",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react-swc": "^4.3.0",
+    "cpy-cli": "^6.0.0",
+    "npm-run-all2": "^8.0.0",
+    "typescript": "^5.6.0",
+    "vite": "^7.0.0"
+  }
+}

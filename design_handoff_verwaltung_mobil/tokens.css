@@ -1,0 +1,72 @@
+:root {
+  /* Color — page */
+  --color-bg: #f6f5f4;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fbfaf6;
+  --color-surface-muted: #f0ede5;
+
+  /* Color — ink */
+  --color-ink: #11151c;
+  --color-ink-muted: #4a5463;
+  --color-ink-subtle: #5a6371;
+  --color-ink-faint: #767d88;
+
+  /* Color — primary */
+  --color-primary: #19795a;
+  --color-primary-hover: #19795a;
+  --color-primary-on: #ffffff;
+  --color-primary-soft: #d1e4dd;
+
+  /* Color — accent (Amt / Lebenslage) */
+  --color-accent-ink: #c66c3b;
+  --color-accent-bg: #f6e1d4;
+  --color-accent-border: #e0b397;
+
+  /* Color — category: Leistung */
+  --color-leistung-ink: #1c6e45;
+  --color-leistung-bg: #e9f5ef;
+  --color-leistung-border: #c4e3d1;
+
+  /* Color — semantic */
+  --color-info: #0f4a99;
+  --color-info-bg: #e6eff9;
+  --color-warn: #8f540a;
+  --color-warn-bg: #fbf0dc;
+  --color-success: #1c6e45;
+  --color-success-bg: #e9f5ef;
+  --color-danger: #962230;
+
+  /* Color — border */
+  --color-border: #d9d5cc;
+  --color-border-strong: #b6b0a3;
+  --color-divider: #e8e4da;
+
+  /* Color — focus */
+  --color-focus: #f5a623;
+
+  /* Radius (deliberate: sharp corners) */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+
+  /* Space scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 56px;
+  --space-10: 72px;
+
+  /* Font */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Shadow */
+  --shadow-card: 0 3px 12px rgba(17, 21, 28, 0.12);
+  --shadow-pop: 0 6px 24px rgba(17, 21, 28, 0.12);
+  --shadow-focus: 0 0 0 3px rgba(245, 166, 35, 0.45);
+}
